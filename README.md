@@ -5,6 +5,8 @@ Kubernetes (AKS at work, GKE on the side) and send fixes upstream to the CNCF to
 
 #### Merged upstream
 
+[![DevStats](https://devstats.app/?username=IstvanCsVarga&theme=cncf)](https://github.com/Skarlso/devstats)
+
 - **[argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts)**: clear canary traffic weights after switching a Rollout to blueGreen ([#5189](https://github.com/argoproj/argo-rollouts/pull/5189))
 - **[open-telemetry/opentelemetry-go-compile-instrumentation](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation)**: keep `.otelc-build` by default for debugging ([#396](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/396))
 - **[fluxcd/image-automation-controller](https://github.com/fluxcd/image-automation-controller)**: explicit timeouts on `Eventually` assertions in the reconciler tests ([#1020](https://github.com/fluxcd/image-automation-controller/pull/1020))
