@@ -1,6 +1,6 @@
 ### Hi, I'm István 👋
 
-Platform engineer at Accenture in Hungary. I build internal developer platforms on
+Platform engineer from Hungary. I build internal developer platforms on
 Kubernetes (AKS at work, GKE on the side) and send fixes upstream to the CNCF tools I run.
 
 #### Merged upstream
